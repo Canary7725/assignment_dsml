@@ -143,18 +143,18 @@
 # - Use `break` to end the loop on a correct guess
 
 
-# secret = 7
-# count = 0
+secret = 7
+count = 0
 
-# while (True):
-#     guess = int(input("Enter your guess: "))
-#     count = count + 1
+while (True):
+    guess = int(input("Enter your guess: "))
+    count = count + 1
 
-#     if guess > secret:
-#         print("Too high")
-#     elif guess < secret:
-#         print("Too low")
-#     else:
-#         print("Correct!")
-#         print("Guesses:", count)
-#         break
+    if guess > secret:
+        print("Too high")
+    elif guess < secret:
+        print("Too low")
+    else:
+        print("Correct!")
+        print("Guesses:", count)
+        break
